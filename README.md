@@ -1,3 +1,4 @@
+<img width="900" height="260" alt="gemini-svg" src="https://github.com/user-attachments/assets/1b83b5ed-5df9-4c16-8f9d-f3770b3c519d" />
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
   <defs>
     <radialGradient id="equinoxGlow" cx="72%" cy="50%" r="48%">
@@ -44,7 +45,9 @@
     <text x="518" y="188" fill="#737373">  .calibrate(<tspan fill="#9aa4ad">"cma_es"</tspan>)</text>
     <text x="518" y="212" fill="#525252">// singularity // mode collapse boundary</text>
   </g>
-</svg><img width="900" height="260" alt="gemini-svg" src="https://github.com/user-attachments/assets/c5f59769-c800-452b-9db4-b77eb8ef3c2e" />
+</svg>
+
+
 <div align="center">
   <img src="./banner.svg" alt="jey-qwe banner" width="100%" />
 </div>
@@ -68,5 +71,4 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=jey-qwe&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=e8ecef&text_color=9aa4ad&icon_color=e8ecef&ring_color=e8ecef" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jey-qwe&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=e8ecef&text_color=9aa4ad" height="165" />
-</p>![Uploading gemini-svg.svg…]()
-
+</p>
